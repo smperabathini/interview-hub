@@ -154,7 +154,7 @@ export const TechnicalQuestionsView: React.FC<TechnicalQuestionsViewProps> = ({
           </div>
 
           <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-            Technical Questions & Architectural Defense
+            Technical Questions & System Design
           </h1>
           <p className="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
             In senior and staff technical interviews, engineers are evaluated on how they defend system tradeoffs, explain concurrency edge cases, and design under failure. Choose any question below or answer the follow-up routed from your sandbox.
